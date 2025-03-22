@@ -17,5 +17,5 @@ Gemini APIを使用したチャットアプリを作成する
 ## 応用編
 
 1. [コードブロックにシンタックスハイライトを付けてみよう](https://github.com/aw-furuta/ai-chat-app/wiki/%E5%BF%9C%E7%94%A8%E7%B7%A8%E2%91%A0)
-2. [チャットUIをLINE風のUIにしてみる](https://github.com/aw-furuta/ai-chat-app/wiki/%E5%BF%9C%E7%94%A8%E7%B7%A8%E2%91%A1)
+2. [チャットをLINE風のUIにしてみる](https://github.com/aw-furuta/ai-chat-app/wiki/%E5%BF%9C%E7%94%A8%E7%B7%A8%E2%91%A1)
 3. [TBD]()
